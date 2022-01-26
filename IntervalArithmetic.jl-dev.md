@@ -9,6 +9,7 @@ Wiki to track decision and discussion about IntervalArithmetic development
 Luca & Benoît meeting
 
 - Luca adds all updated ITF1788 tests to master, to keep track of what is already failing and avoid regression
+  - tests use `===`
   - use `@test_broken` for failing tests instead of `@test_skip`, easier to update tests as fixed
   - for the moment, disregard warning issues and come back to those later
   - IntervalContractors added as test target, to see how changes in IA affect that (left for later discussion if moving it here or not)
